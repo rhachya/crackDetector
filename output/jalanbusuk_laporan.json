@@ -1,0 +1,357 @@
+{
+  "metadata": {
+    "file_input": ".\\jalanbusuk.png",
+    "file_output": "output\\jalanbusuk_result.jpg",
+    "waktu_analisis": "2026-05-19T12:09:29.871983",
+    "ukuran_gambar": {
+      "lebar_px": 1200,
+      "tinggi_px": 776
+    },
+    "konfigurasi_detektor": {
+      "blur_kernel": 5,
+      "canny_low": 30,
+      "canny_high": 100,
+      "min_crack_area": 50,
+      "morph_kernel": 3
+    }
+  },
+  "penilaian_keparahan": {
+    "tingkat": "parah",
+    "rekomendasi": "SEGERA tangani. Retak ekstensif menunjukkan kerusakan struktural. Konsultasi insinyur sipil.",
+    "jumlah_retakan": 18,
+    "total_area_retak_persen": 84.5267
+  },
+  "daftar_retakan": [
+    {
+      "bounding_box": {
+        "x": 771,
+        "y": 609,
+        "w": 27,
+        "h": 12
+      },
+      "area_px": 86.5,
+      "area_persen": 0.0093,
+      "panjang_px": 69.87,
+      "lebar_estimasi_px": 2.44,
+      "sudut_derajat": 16.85,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 204,
+      "aspect_ratio": 2.08,
+      "id": 1
+    },
+    {
+      "bounding_box": {
+        "x": 79,
+        "y": 231,
+        "w": 95,
+        "h": 100
+      },
+      "area_px": 3285.0,
+      "area_persen": 0.3528,
+      "panjang_px": 591.99,
+      "lebar_estimasi_px": 11.08,
+      "sudut_derajat": 61.07,
+      "arah": "vertikal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 1772,
+      "aspect_ratio": 1.04,
+      "id": 2
+    },
+    {
+      "bounding_box": {
+        "x": 866,
+        "y": 186,
+        "w": 10,
+        "h": 16
+      },
+      "area_px": 88.5,
+      "area_persen": 0.0095,
+      "panjang_px": 42.56,
+      "lebar_estimasi_px": 4.06,
+      "sudut_derajat": 74.34,
+      "arah": "vertikal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 133,
+      "aspect_ratio": 1.45,
+      "id": 3
+    },
+    {
+      "bounding_box": {
+        "x": 0,
+        "y": 186,
+        "w": 103,
+        "h": 94
+      },
+      "area_px": 3951.5,
+      "area_persen": 0.4243,
+      "panjang_px": 911.71,
+      "lebar_estimasi_px": 8.66,
+      "sudut_derajat": -27.64,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 2432,
+      "aspect_ratio": 1.08,
+      "id": 4
+    },
+    {
+      "bounding_box": {
+        "x": 159,
+        "y": 77,
+        "w": 12,
+        "h": 11
+      },
+      "area_px": 89.0,
+      "area_persen": 0.0096,
+      "panjang_px": 33.31,
+      "lebar_estimasi_px": 5.19,
+      "sudut_derajat": -21.88,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 115,
+      "aspect_ratio": 1.0,
+      "id": 5
+    },
+    {
+      "bounding_box": {
+        "x": 812,
+        "y": 74,
+        "w": 30,
+        "h": 20
+      },
+      "area_px": 98.5,
+      "area_persen": 0.0106,
+      "panjang_px": 128.5,
+      "lebar_estimasi_px": 1.52,
+      "sudut_derajat": -19.51,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 298,
+      "aspect_ratio": 1.43,
+      "id": 6
+    },
+    {
+      "bounding_box": {
+        "x": 36,
+        "y": 66,
+        "w": 23,
+        "h": 11
+      },
+      "area_px": 77.5,
+      "area_persen": 0.0083,
+      "panjang_px": 46.04,
+      "lebar_estimasi_px": 3.29,
+      "sudut_derajat": 20.23,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 167,
+      "aspect_ratio": 1.92,
+      "id": 7
+    },
+    {
+      "bounding_box": {
+        "x": 73,
+        "y": 63,
+        "w": 15,
+        "h": 20
+      },
+      "area_px": 68.0,
+      "area_persen": 0.0073,
+      "panjang_px": 53.11,
+      "lebar_estimasi_px": 2.51,
+      "sudut_derajat": 57.19,
+      "arah": "diagonal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 159,
+      "aspect_ratio": 1.25,
+      "id": 8
+    },
+    {
+      "bounding_box": {
+        "x": 0,
+        "y": 53,
+        "w": 26,
+        "h": 21
+      },
+      "area_px": 113.5,
+      "area_persen": 0.0122,
+      "panjang_px": 81.01,
+      "lebar_estimasi_px": 2.77,
+      "sudut_derajat": 40.54,
+      "arah": "diagonal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 240,
+      "aspect_ratio": 1.18,
+      "id": 9
+    },
+    {
+      "bounding_box": {
+        "x": 976,
+        "y": 14,
+        "w": 25,
+        "h": 16
+      },
+      "area_px": 204.0,
+      "area_persen": 0.0219,
+      "panjang_px": 64.46,
+      "lebar_estimasi_px": 6.23,
+      "sudut_derajat": -4.55,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 218,
+      "aspect_ratio": 1.47,
+      "id": 10
+    },
+    {
+      "bounding_box": {
+        "x": 895,
+        "y": 14,
+        "w": 24,
+        "h": 24
+      },
+      "area_px": 151.5,
+      "area_persen": 0.0163,
+      "panjang_px": 87.7,
+      "lebar_estimasi_px": 3.42,
+      "sudut_derajat": 124.4,
+      "arah": "diagonal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 244,
+      "aspect_ratio": 0.96,
+      "id": 11
+    },
+    {
+      "bounding_box": {
+        "x": 1011,
+        "y": 9,
+        "w": 26,
+        "h": 12
+      },
+      "area_px": 112.0,
+      "area_persen": 0.012,
+      "panjang_px": 61.63,
+      "lebar_estimasi_px": 3.58,
+      "sudut_derajat": -15.2,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 198,
+      "aspect_ratio": 2.0,
+      "id": 12
+    },
+    {
+      "bounding_box": {
+        "x": 1150,
+        "y": 0,
+        "w": 50,
+        "h": 56
+      },
+      "area_px": 779.0,
+      "area_persen": 0.0837,
+      "panjang_px": 302.97,
+      "lebar_estimasi_px": 5.13,
+      "sudut_derajat": -39.83,
+      "arah": "diagonal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 840,
+      "aspect_ratio": 1.1,
+      "id": 13
+    },
+    {
+      "bounding_box": {
+        "x": 941,
+        "y": 0,
+        "w": 27,
+        "h": 27
+      },
+      "area_px": 119.5,
+      "area_persen": 0.0128,
+      "panjang_px": 142.15,
+      "lebar_estimasi_px": 1.67,
+      "sudut_derajat": 131.2,
+      "arah": "diagonal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 329,
+      "aspect_ratio": 0.96,
+      "id": 14
+    },
+    {
+      "bounding_box": {
+        "x": 900,
+        "y": 0,
+        "w": 23,
+        "h": 11
+      },
+      "area_px": 116.5,
+      "area_persen": 0.0125,
+      "panjang_px": 64.87,
+      "lebar_estimasi_px": 3.54,
+      "sudut_derajat": 14.13,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 187,
+      "aspect_ratio": 1.92,
+      "id": 15
+    },
+    {
+      "bounding_box": {
+        "x": 798,
+        "y": 0,
+        "w": 88,
+        "h": 43
+      },
+      "area_px": 1784.5,
+      "area_persen": 0.1916,
+      "panjang_px": 458.06,
+      "lebar_estimasi_px": 7.77,
+      "sudut_derajat": -5.72,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 1328,
+      "aspect_ratio": 2.0,
+      "id": 16
+    },
+    {
+      "bounding_box": {
+        "x": 0,
+        "y": 0,
+        "w": 1200,
+        "h": 776
+      },
+      "area_px": 772090.5,
+      "area_persen": 82.9135,
+      "panjang_px": 18849.75,
+      "lebar_estimasi_px": 81.92,
+      "sudut_derajat": 2.56,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 50998,
+      "aspect_ratio": 1.54,
+      "id": 17
+    },
+    {
+      "bounding_box": {
+        "x": 0,
+        "y": 0,
+        "w": 141,
+        "h": 60
+      },
+      "area_px": 3897.5,
+      "area_persen": 0.4185,
+      "panjang_px": 941.48,
+      "lebar_estimasi_px": 8.27,
+      "sudut_derajat": 0.49,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 2514,
+      "aspect_ratio": 2.31,
+      "id": 18
+    }
+  ],
+  "ringkasan": {
+    "total_retakan": 18,
+    "retak_terpanjang_px": 18849.75,
+    "retak_terlebar_px": 81.92,
+    "jenis_dominan": "alligator",
+    "arah_dominan": "horizontal"
+  }
+}

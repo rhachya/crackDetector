@@ -1,0 +1,249 @@
+{
+  "metadata": {
+    "file_input": "sample_crack.jpg",
+    "file_output": "output/sample_crack_result.jpg",
+    "waktu_analisis": "2026-05-19T02:52:31.831190",
+    "ukuran_gambar": {
+      "lebar_px": 640,
+      "tinggi_px": 480
+    },
+    "konfigurasi_detektor": {
+      "blur_kernel": 5,
+      "canny_low": 30,
+      "canny_high": 100,
+      "min_crack_area": 50,
+      "morph_kernel": 3
+    }
+  },
+  "penilaian_keparahan": {
+    "tingkat": "sedang",
+    "rekomendasi": "Perlu perbaikan segera. Lakukan pengisian retak (crack sealing) dalam 1-3 bulan.",
+    "jumlah_retakan": 12,
+    "total_area_retak_persen": 1.5041
+  },
+  "daftar_retakan": [
+    {
+      "bounding_box": {
+        "x": 241,
+        "y": 452,
+        "w": 26,
+        "h": 28
+      },
+      "area_px": 98.5,
+      "area_persen": 0.0321,
+      "panjang_px": 115.25,
+      "lebar_estimasi_px": 1.69,
+      "sudut_derajat": 35.98,
+      "arah": "diagonal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 32,
+      "aspect_ratio": 1.04,
+      "id": 1
+    },
+    {
+      "bounding_box": {
+        "x": 375,
+        "y": 445,
+        "w": 13,
+        "h": 9
+      },
+      "area_px": 58.5,
+      "area_persen": 0.019,
+      "panjang_px": 32.9,
+      "lebar_estimasi_px": 3.45,
+      "sudut_derajat": -0.59,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 9,
+      "aspect_ratio": 1.3,
+      "id": 2
+    },
+    {
+      "bounding_box": {
+        "x": 477,
+        "y": 377,
+        "w": 41,
+        "h": 85
+      },
+      "area_px": 335.0,
+      "area_persen": 0.109,
+      "panjang_px": 210.89,
+      "lebar_estimasi_px": 3.16,
+      "sudut_derajat": 64.4,
+      "arah": "vertikal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 99,
+      "aspect_ratio": 2.02,
+      "id": 3
+    },
+    {
+      "bounding_box": {
+        "x": 548,
+        "y": 358,
+        "w": 20,
+        "h": 17
+      },
+      "area_px": 53.0,
+      "area_persen": 0.0173,
+      "panjang_px": 78.46,
+      "lebar_estimasi_px": 1.33,
+      "sudut_derajat": 131.27,
+      "arah": "diagonal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 7,
+      "aspect_ratio": 1.11,
+      "id": 4
+    },
+    {
+      "bounding_box": {
+        "x": 136,
+        "y": 308,
+        "w": 21,
+        "h": 21
+      },
+      "area_px": 73.0,
+      "area_persen": 0.0238,
+      "panjang_px": 75.28,
+      "lebar_estimasi_px": 1.91,
+      "sudut_derajat": 39.14,
+      "arah": "diagonal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 25,
+      "aspect_ratio": 0.95,
+      "id": 5
+    },
+    {
+      "bounding_box": {
+        "x": 196,
+        "y": 304,
+        "w": 25,
+        "h": 18
+      },
+      "area_px": 65.5,
+      "area_persen": 0.0213,
+      "panjang_px": 79.36,
+      "lebar_estimasi_px": 1.63,
+      "sudut_derajat": 36.27,
+      "arah": "diagonal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 24,
+      "aspect_ratio": 1.32,
+      "id": 6
+    },
+    {
+      "bounding_box": {
+        "x": 349,
+        "y": 248,
+        "w": 103,
+        "h": 113
+      },
+      "area_px": 1052.5,
+      "area_persen": 0.3426,
+      "panjang_px": 536.57,
+      "lebar_estimasi_px": 3.92,
+      "sudut_derajat": 126.75,
+      "arah": "diagonal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 339,
+      "aspect_ratio": 1.09,
+      "id": 7
+    },
+    {
+      "bounding_box": {
+        "x": 121,
+        "y": 229,
+        "w": 15,
+        "h": 24
+      },
+      "area_px": 78.5,
+      "area_persen": 0.0256,
+      "panjang_px": 74.7,
+      "lebar_estimasi_px": 2.07,
+      "sudut_derajat": 76.24,
+      "arah": "vertikal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 24,
+      "aspect_ratio": 1.5,
+      "id": 8
+    },
+    {
+      "bounding_box": {
+        "x": 507,
+        "y": 113,
+        "w": 15,
+        "h": 14
+      },
+      "area_px": 70.0,
+      "area_persen": 0.0228,
+      "panjang_px": 51.46,
+      "lebar_estimasi_px": 2.67,
+      "sudut_derajat": -25.48,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 5,
+      "aspect_ratio": 1.0,
+      "id": 9
+    },
+    {
+      "bounding_box": {
+        "x": 249,
+        "y": 97,
+        "w": 315,
+        "h": 34
+      },
+      "area_px": 1068.5,
+      "area_persen": 0.3478,
+      "panjang_px": 727.01,
+      "lebar_estimasi_px": 2.94,
+      "sudut_derajat": 3.11,
+      "arah": "horizontal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 193,
+      "aspect_ratio": 9.0,
+      "id": 10
+    },
+    {
+      "bounding_box": {
+        "x": 79,
+        "y": 50,
+        "w": 143,
+        "h": 412
+      },
+      "area_px": 1494.5,
+      "area_persen": 0.4865,
+      "panjang_px": 939.57,
+      "lebar_estimasi_px": 3.18,
+      "sudut_derajat": 72.01,
+      "arah": "vertikal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 187,
+      "aspect_ratio": 2.86,
+      "id": 11
+    },
+    {
+      "bounding_box": {
+        "x": 0,
+        "y": 0,
+        "w": 19,
+        "h": 21
+      },
+      "area_px": 173.0,
+      "area_persen": 0.0563,
+      "panjang_px": 90.94,
+      "lebar_estimasi_px": 3.76,
+      "sudut_derajat": 82.25,
+      "arah": "vertikal",
+      "jenis_retak": "alligator",
+      "jumlah_cabang": 39,
+      "aspect_ratio": 1.05,
+      "id": 12
+    }
+  ],
+  "ringkasan": {
+    "total_retakan": 12,
+    "retak_terpanjang_px": 939.57,
+    "retak_terlebar_px": 3.92,
+    "jenis_dominan": "alligator",
+    "arah_dominan": "diagonal"
+  }
+}
